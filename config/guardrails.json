@@ -39,6 +39,19 @@
     "min": 25,
     "max": 135
   },
+  "anti_copycat_visual_blacklist": [
+    "ui-v5-hud",
+    "ui-v5-skin-windows",
+    "10-profession-line",
+    "11-profession-line",
+    "12-profession-line",
+    "01-inventory-bag",
+    "02-character.png",
+    "01-05-world-hud",
+    "equipment-icons",
+    "weapon-oath-forge",
+    "mingwen"
+  ],
   "scan_extensions": [
     ".md",
     ".json",
@@ -56,6 +69,7 @@
   "buzzword_ignore_files": [
     "AGENTS.md",
     "config/guardrails.json",
+    "docs/anti-copycat-and-pillars.md",
     "docs/persona-and-boundaries.md",
     "docs/voice-and-style.md",
     "README.md"

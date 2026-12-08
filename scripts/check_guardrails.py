@@ -37,6 +37,7 @@ def main() -> int:
     hash_labels = cfg.get("blocked_2gram_labels", {})
     local_blocked = cfg.get("blocked_plaintext_local", [])
     buzzwords = cfg.get("ai_buzzwords_blacklist", [])
+    anti_copycat_paths = [p.lower() for p in cfg.get("anti_copycat_visual_blacklist", [])]
     sensitive_patterns = [re.compile(p) for p in cfg.get("sensitive_regexes", [])]
     scan_exts = set(cfg.get("scan_extensions", [".md", ".json", ".srt", ".txt"]))
     ignore_dirs = set(cfg.get("ignore_dirs", [".git", "__pycache__"]))
@@ -108,8 +109,30 @@ def main() -> int:
                 if not voice:
                     warnings.append(f"[WARN] {ep_dir.name} shot #{idx} has empty voice_line")
                 media = str(shot.get("media_path", "")).strip()
-                if media and not media.startswith("[") and not Path(media).exists():
-                    warnings.append(f"[WARN] {ep_dir.name} shot #{idx} media_path not found on disk: {media}")
+                if media and not media.startswith("["):
+                    media_l = media.lower()
+                    for blocked_pat in anti_copycat_paths:
+                        if blocked_pat in media_l:
+                            errors.append(
+                                f"[ERROR][ANTI_COPYCAT_UI] {ep_dir.name} shot #{idx} exposes restricted UI/HUD asset '{blocked_pat}': {media}"
+                            )
+                    if not Path(media).exists():
+                        warnings.append(f"[WARN] {ep_dir.name} shot #{idx} media_path not found on disk: {media}")
+
+    # 5. Check render scripts do not embed restricted full-UI/HUD paths
+    scripts_dir = REPO_ROOT / "scripts"
+    if scripts_dir.exists():
+        for py_file in sorted(scripts_dir.glob("*.py")):
+            if py_file.name == "check_guardrails.py":
+                continue
+            py_rel = py_file.relative_to(REPO_ROOT).as_posix()
+            for line_no, line in enumerate(py_file.read_text(encoding="utf-8").splitlines(), start=1):
+                line_l = line.lower()
+                for blocked_pat in anti_copycat_paths:
+                    if blocked_pat in line_l:
+                        errors.append(
+                            f"[ERROR][ANTI_COPYCAT_UI] {py_rel}:{line_no} references restricted UI/HUD asset '{blocked_pat}'"
+                        )
 
             if total_sec < bounds["min"] or total_sec > bounds["max"]:
                 warnings.append(
