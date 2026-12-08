@@ -1,0 +1,22 @@
+{
+  "id": "EP06",
+  "slug": "dumb-model-half-month-rebuild",
+  "project_public_name": "代号：VOW",
+  "date_range": "2026-10-27 ~ 11-10",
+  "title": "用错降智模型白费半个月，兼职熬到凌晨一点差点弃坑，还好三哥陪着把前三张图重构出来",
+  "audience": "双吃（AI选型血泪史 + 兼职独立开发/老网游兄弟情）",
+  "status": "scripted",
+  "core_growth_episode": true,
+  "created_at": "2026-12-08",
+  "commits": [],
+  "evidence": [
+    "E:/vow_reign-source/docs/ch1-level-redesign-20261110.md",
+    "E:/vow_reign-source/docs/ch1-fix-plan-employee1-20261110.md",
+    "E:/vowreign_assets/Local/Reviews/map03-cutaway-near-before-20261102.png",
+    "E:/vowreign_assets/Local/Reviews/look-capture-20261204/140426-decor51-ow-after/02-middle_1325_t1.png",
+    "E:/vowreign_assets/Local/Reviews/look-capture-20261204/140426-decor51-ow-after/03-hall_1325_t1.png",
+    "E:/vowreign_assets/Local/Reviews/look-capture-20261204/140426-decor51-ow-after/09-bell-plaza_1325_t1.png"
+  ],
+  "next_problem": "为了把降智模型耽误掉的这半个月进度追回来，我急了眼——干脆两台电脑同时开 5 个 AI 并行施工，结果当晚直接打成「AI 内战」、5 条线抢一把编译锁。",
+  "comment_prompt": "你们用 AI 干大项目踩过「模型选错/突然降智、半个月全白干」的坑吗？兼职做项目卡壳时，你身边也有个不泼冷水、愿意陪你熬夜的兄弟吗？"
+}
