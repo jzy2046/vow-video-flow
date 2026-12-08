@@ -1,0 +1,35 @@
+# Rendered outputs & local media cache (never commit large binaries)
+output/
+media_cache/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.psd
+*.prproj
+*.utrace
+
+# Local private config (e.g. extra blocked words, API keys, voice clone IDs)
+config/guardrails.local.json
+config/paths.local.json
+.env
+.env.*
+
+# Python / OS / Editor
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

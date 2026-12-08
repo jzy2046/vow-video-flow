@@ -1,0 +1,52 @@
+{
+  "public_name": "代号：VOW",
+  "blocked_2gram_sha256": [
+    "9b7766bec9e9fa543c68198dafc04d3c40faa3d4684146f85c808f7e468446dd"
+  ],
+  "ai_buzzwords_blacklist": [
+    "赋能",
+    "颠覆",
+    "降本增效",
+    "从0到1",
+    "从 0 到 1",
+    "闭环",
+    "抓手",
+    "赛道",
+    "底层逻辑",
+    "里程碑",
+    "降维打击",
+    "全链路赋能",
+    "生态矩阵",
+    "史诗级突破",
+    "一键生成游戏"
+  ],
+  "sensitive_regexes": [
+    "(?i)(api[_-]?key|secret[_-]?key|password|passwd|access[_-]?token)\\s*[:=]\\s*['\"][^'\"]{6,}['\"]",
+    "(?i)sk-[a-z0-9]{20,}",
+    "\\b(?:10|172\\.(?:1[6-9]|2\\d|3[01])|192\\.168)\\.\\d{1,3}\\.\\d{1,3}:\\d{2,5}\\b"
+  ],
+  "duration_bounds_seconds": {
+    "min": 25,
+    "max": 135
+  },
+  "scan_extensions": [
+    ".md",
+    ".json",
+    ".srt",
+    ".txt",
+    ".yaml",
+    ".yml"
+  ],
+  "ignore_dirs": [
+    ".git",
+    "__pycache__",
+    "output",
+    "media_cache"
+  ],
+  "buzzword_ignore_files": [
+    "AGENTS.md",
+    "config/guardrails.json",
+    "docs/voice-and-style.md",
+    "README.md"
+  ]
+}

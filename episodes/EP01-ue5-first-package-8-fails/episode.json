@@ -1,0 +1,20 @@
+{
+  "id": "EP01",
+  "slug": "ue5-first-package-8-fails",
+  "project_public_name": "代号：VOW",
+  "date_range": "2026-10-09 ~ 10-14",
+  "title": "头铁开坑 UE5，以为叫 AI 摆个村子就能玩，结果打包翻了 8 次车",
+  "audience": "AI圈 / 独立开发",
+  "status": "scripted",
+  "created_at": "2026-12-08",
+  "commits": [
+    "937902bb7",
+    "df176a0e1"
+  ],
+  "evidence": [
+    "E:/vow_reign-source/docs/ashpine-valley-postmortem.md",
+    "E:/vow_reign-source/assets/concepts/source-prompts.md"
+  ],
+  "next_problem": "村子能进去了，但怪横着跑、放技能还能把客户端干闪退。",
+  "comment_prompt": "你们第一次让 AI 碰 UE5 打包时，有没有被『编辑器里好好的、一打包就报错』坑到怀疑人生？"
+}

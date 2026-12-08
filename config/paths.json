@@ -1,0 +1,13 @@
+{
+  "project_public_name": "代号：VOW",
+  "game_repo_path": "E:/vow_reign-source",
+  "asset_reviews_path": "E:/vowreign_assets/Local/Reviews",
+  "source_art_path": "E:/vowreign_assets/SourceArt",
+  "render_output_dir": "E:/vowreign_assets/Local/VideoFlowOut",
+  "video_spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "font_path": "C:/Windows/Fonts/msyhbd.ttc"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "season": "S1",
+  "project_public_name": "代号：VOW",
+  "updated_at": "2026-12-08",
+  "episodes": [
+    {
+      "id": "EP01",
+      "slug": "ue5-first-package-8-fails",
+      "date_range": "2026-10-09 ~ 10-14",
+      "title": "头铁开坑 UE5，以为叫 AI 摆个村子就能玩，结果打包翻了 8 次车",
+      "audience": "AI圈 / 独立开发",
+      "status": "scripted",
+      "dir": "episodes/EP01-ue5-first-package-8-fails",
+      "one_line_hook": "我以为让 AI 搭个新手村就能开测，结果光打包就翻了 8 次车、显存干爆、服务端启动空指针秒崩。",
+      "evidence": [
+        "E:/vow_reign-source/docs/ashpine-valley-postmortem.md",
+        "E:/vow_reign-source/assets/concepts/source-prompts.md"
+      ],
+      "commits": ["937902bb7", "df176a0e1"],
+      "next_problem": "村子能进去了，但怪横着跑、放技能还能把客户端干闪退。",
+      "comment_prompt": "你们第一次让 AI 碰 UE5 打包时，有没有被『编辑器里好好的、一打包就报错』坑到怀疑人生？"
+    },
+    {
+      "id": "EP02",
+      "slug": "boar-crabwalk-vfx-crash",
+      "date_range": "2026-10-17 ~ 10-21",
+      "title": "野猪跳螃蟹步、火球一炸客户端就闪退",
+      "audience": "双吃（AI圈 + MMO玩家）",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "AI 做的野猪满地横着跑，火球回调先把定时器删了再去读变量，一炸准时闪退。",
+      "evidence": [
+        "E:/vow_reign-source/docs/source-decisions.md",
+        "E:/vow_reign-source/docs/sword-trails-20261023.md"
+      ],
+      "commits": ["f908a4d81", "df3b23d04"],
+      "next_problem": "工程涨到 87GB，改两行代码打包动不动白编 2.5 小时。",
+      "comment_prompt": "玩动作 MMO 你最忍不了哪种『廉价感』？怪横着滑步、背身砍空气，还是技能全屏光污染？"
+    },
+    {
+      "id": "EP03",
+      "slug": "build-2h-fail-and-preflight-gate",
+      "date_range": "2026-11-01 ~ 11-06",
+      "title": "白编 2.5 小时 + 差点只换服不换库，人类被迫给 AI 造「安检门」",
+      "audience": "AI编程 / 工程向",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "AI 起重名变量让全量打包白跑 1 小时 42 分，上线还差点忘了同步更新数据库和 API。",
+      "evidence": [
+        "E:/vow_reign-source/docs/build-hazard-preflight-20261105.md",
+        "E:/vow_reign-source/scripts/check-ue-build-hazards.py",
+        "E:/vow_reign-source/scripts/verify-fullstack-release.py",
+        "E:/vow_reign-source/docs/workspace-storage-audit-20261101.md"
+      ],
+      "commits": ["75dcf7c2"],
+      "next_problem": "包稳稳发上测试服了，进客户端一看画面灰蒙蒙、人物全黑成煤球。",
+      "comment_prompt": "用 AI 写中大型项目，是死磕提示词更有用，还是给 AI 套一堆『犯错就拦截的安检脚本』更有用？"
+    },
+    {
+      "id": "EP04",
+      "slug": "copy-aaa-color-grading-fail",
+      "date_range": "2026-11-07 ~ 11-15",
+      "title": "照抄大厂 22 层调色翻车！编辑器美如画，客户端里人黑成煤球",
+      "audience": "双吃（美术/引擎 + MMO玩家）",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "照抄大厂无缝大世界调色，忘了玩家端跑 SM5 没 Lumen，斜俯视角也看不到天，大雾还把红圈预警盖没了。",
+      "evidence": [
+        "E:/vow_reign-source/docs/look-mechanism-20261107.md",
+        "E:/vow_reign-source/docs/look-figure-albedo-20261202.md",
+        "E:/vowreign_assets/Local/Reviews/look-capture-20261122",
+        "E:/vowreign_assets/Local/Reviews/look-content-20261202/fenfa",
+        "E:/vowreign_assets/Local/Reviews/map03-n15-r63-live-20261102.mp4"
+      ],
+      "commits": [],
+      "next_problem": "画面找到门道后膨胀了，开五六个 AI 并行干活，当晚演成 AI 内战。",
+      "comment_prompt": "玩俯视角端游，你更要电影感拉满，还是哪怕开最低画质也能一眼看清红圈预警和自己人在哪？"
+    },
+    {
+      "id": "EP05",
+      "slug": "396-commits-5-ai-build-lock-war",
+      "date_range": "2026-11-12 ~ 11-16",
+      "title": "一天狂交 396 次提交的代价——5 个 AI 抢编译锁，把同伙活活饿了 3 小时",
+      "audience": "AI圈爆款向",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "以为多开几个 AI 就能效率翻五倍，结果 5 条线抢一把编译锁、同秒双开 UBT 干爆内存，还把进度板写成了 849KB。",
+      "evidence": [
+        "E:/vow_reign-source/docs/build-lock-20261113.md",
+        "E:/vow_reign-source/scripts/ue/build-lock.py",
+        "E:/vow_reign-source/docs/ch1-fix-board.md",
+        "E:/vow_reign-source/skills/vowreign-long-task-orchestration/SKILL.md"
+      ],
+      "commits": [],
+      "next_problem": "AI 终于不抢锁打架了，19.1 测试包上线一看——雪原 NPC、地牢门、弩箭全隐身了。",
+      "comment_prompt": "试过同时开 5 个 AI 改同一个工程吗？最后到底是效率起飞，还是互相抢内存、擦屁股？"
+    },
+    {
+      "id": "EP06",
+      "slug": "invisible-npc-and-rejected-ai-ui",
+      "date_range": "2026-11-18 ~ 11-21",
+      "title": "「隐身 NPC 灵异事件」+ AI 自画草稿 UI 被当场毙掉",
+      "audience": "双吃（AI圈 + 玩家）",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "AI 爱用字符串拼路径加载模型，打包漏了个精光，雪原 NPC 只剩空中飘名字；自画 UI 还被我当场打回重做。",
+      "evidence": [
+        "E:/vow_reign-source/docs/cook-path-refs-20261121.md",
+        "E:/vowreign_assets/Local/Reviews/cook-path-refs-20261121/r19-1.json",
+        "E:/vow_reign-source/docs/ui-redesign-20261118.md",
+        "E:/vowreign_assets/SourceArt/UiIntake20261118/r3-components/_sheets",
+        "E:/vowreign_assets/Local/Reviews/prompt-ui-20261128/shots-r2",
+        "E:/vowreign_assets/Local/Reviews/levelup-glow-20261119/levelup-glow-preview.gif"
+      ],
+      "commits": [],
+      "next_problem": "界面体面了、模型不隐身了，拉近一看主角和 Boss——AI 3D 建模恐怖谷来了。",
+      "comment_prompt": "看一款独立游戏，你最容易一眼看出『廉价感/AI味』的是建模贴图，还是字顶边框、排版乱的 UI？"
+    },
+    {
+      "id": "EP07",
+      "slug": "3d-uncanny-valley-boss-split-and-neck-fusion",
+      "date_range": "2026-11-16 ~ 11-26",
+      "title": "AI 3D 建模的恐怖谷——石碑跟着脊柱折成麻花，主角换头脖子裂开",
+      "audience": "双吃（AI 3D + MMO玩家）",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "Boss 背上的巨型石碑跟着弯腰扭成橡皮泥，主角换头脖子一道裂口；人类被迫去啃 Blender 教程教 AI 拆件焊脖子。",
+      "evidence": [
+        "E:/vow_reign-source/skills/vowreign-head-body-fusion/SKILL.md",
+        "E:/vow_reign-source/skills/vowreign-boss-polish-pipeline/SKILL.md",
+        "E:/vowreign_assets/Local/Reviews/b03_prod_pie",
+        "E:/vowreign_assets/Local/Reviews/b04_formal_map08_pie_20261123",
+        "E:/vowreign_assets/Local/Reviews/hero-dunwei-integration-20261126/shots/inspect"
+      ],
+      "commits": [],
+      "next_problem": "人和 Boss 终于能见人了，进测试服挂机几小时——越打越卡变成 PPT。",
+      "comment_prompt": "如果独立 MMO 用 AI 生成 3D 粗模、人类再拆件修权重修接缝，你能接受吗？看 Boss 战你最出戏的是哪一点？"
+    },
+    {
+      "id": "EP08",
+      "slug": "dps-meter-561ms-disk-write-lag",
+      "date_range": "2026-11-29",
+      "title": "「跑步 60 帧、一打怪变 PPT」——真凶竟是每 0.5 秒写盘的伤害统计",
+      "audience": "程序员 / 玩家吃瓜爆款向",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "加完数据库索引还是卡、重登也卡；抓出 83 秒性能包一看，54 秒全堵在伤害统计每 0.5 秒往硬盘全量重写 0.65MB JSON。",
+      "evidence": [
+        "E:/vow_reign-source/docs/dps-meter-lag-20261129.md",
+        "E:/vowreign_assets/Local/Reviews/lag-trace-20261129"
+      ],
+      "commits": [],
+      "next_problem": "客户端丝滑了，测试服还是隐隐一顿一顿——锅真在服务器自己头上。",
+      "comment_prompt": "你见过最哭笑不得的性能 Bug 是啥？来比比『每 0.5 秒在主线程重写一遍全量历史 JSON』有多离谱。"
+    },
+    {
+      "id": "EP09",
+      "slug": "one-player-10fps-server-and-anticheat",
+      "date_range": "2026-12-02 ~ 12-06",
+      "title": "1 个人上线就把服务器干到 10 帧！恶补 200 人同服的网络课",
+      "audience": "硬核 MMO 玩家 + 后端/网络",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "1 个人在线就把 DS 干到 10 帧，Linux 服务器居然还在白跑骨骼动画、单线程 GC 每分钟硬卡 435ms。",
+      "evidence": [
+        "E:/vow_reign-source/docs/ds-client-offload-20261202.md",
+        "E:/vow_reign-source/docs/movement-sync-balance-20261206.md",
+        "E:/vow_reign-source/game/Vowreign/Source/Vowreign/Character/VowCharacterMovementComponent.ClientAuthority.cpp"
+      ],
+      "commits": [],
+      "next_problem": "服务器撑住了，真人进服验细节，AI「嘴上说修好了、实机还坏着」开始频繁坑人。",
+      "comment_prompt": "玩多人网游你更烦哪种？为了死防外挂偶尔被服务器强行拉回，还是允许极小容差换一套丝滑走位？"
+    },
+    {
+      "id": "EP10",
+      "slug": "ai-says-fixed-boss-stabs-air-and-missed-branch",
+      "date_range": "2026-12-02 ~ 12-07",
+      "title": "AI 嘴上说「修好了」，实机 Boss 还在背身戳空气 + 忘合分支连漏两包",
+      "audience": "AI圈强共鸣",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "AI 宣称修完 Boss 侧身，实机一截屏胸口正了、长枪拖在屁股后戳空气；聊天悬停每秒重建控件根本弹不出来。",
+      "evidence": [
+        "E:/vow_reign-source/docs/playtest-fixes-20261206.md",
+        "E:/vow_reign-source/docs/game-feel-20261202.md",
+        "E:/vowreign_assets/Local/Reviews/ui-v5-hud-20261204",
+        "E:/vow_reign-source/docs/release-queue.md"
+      ],
+      "commits": [],
+      "next_problem": "PC + 78.8MB 安卓单包 APK + 双端热更都上线了，但「能跑」离「好玩上头」还差一截。",
+      "comment_prompt": "用 AI 写代码，最让你血压瞬间飙升的一句话是不是『我已经彻底修复了』？你们是怎么逼 AI 交真证据的？"
+    },
+    {
+      "id": "EP11",
+      "slug": "framework-works-now-polish-with-beta-testers",
+      "date_range": "2026-12-07 ~ 12-08",
+      "title": "框架终于全跑通，但 11 条「挑刺清单」说明——好玩只能靠真人磨",
+      "audience": "核心 MMO 内测招募",
+      "status": "idea",
+      "dir": "",
+      "one_line_hook": "60 天 3882 次提交搭出双端联机框架，自己一上手就憋出 11 条手感毛病：Boss 居然不会平 A、开背包还打断寻路。",
+      "evidence": [
+        "E:/vow_reign-source/docs/combat-ux-tuning-20261207.md",
+        "E:/vow_reign-source/docs/release-queue.md",
+        "E:/vow_reign-source/docs/design/weapon-oath-forge-20261207/v5-real-ui.html",
+        "E:/vowreign_assets/Local/Reviews/mobile-client-20261203"
+      ],
+      "commits": ["83ccbae4"],
+      "next_problem": "九职业平衡、多人压测、双端手感与副本开荒——需要第一批真玩家进服一起骂、一起改。",
+      "comment_prompt": "《代号：VOW》现在 PC 和安卓都能跑了，但手感还在每天挨骂每天改。如果拉你当第一批毒舌内测官，你最想先拿哪个职业下场挑刺？评论区报职业！"
+    }
+  ]
+}
