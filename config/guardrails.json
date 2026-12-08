@@ -46,6 +46,7 @@
   "buzzword_ignore_files": [
     "AGENTS.md",
     "config/guardrails.json",
+    "docs/persona-and-boundaries.md",
     "docs/voice-and-style.md",
     "README.md"
   ]
