@@ -103,7 +103,7 @@ def render_shot(
             "-loop", "1", "-t", f"{dur:.3f}", "-i", str(media_path),
             "-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
             "-vf", vf,
-            "-r", str(fps), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest",
+            "-r", str(fps), "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest",
             str(out_seg),
         ]
     elif media_path and media_path.exists() and media_path.suffix.lower() in VIDEO_EXTS:
@@ -118,7 +118,7 @@ def render_shot(
             "-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
             "-map", "0:v:0", "-map", "1:a:0",
             "-vf", vf,
-            "-r", str(fps), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest",
+            "-r", str(fps), "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest",
             str(out_seg),
         ]
     else:
@@ -142,7 +142,7 @@ def render_shot(
             "-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"color=c=0x111722:s={w}x{h}:r={fps}",
             "-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
             "-vf", vf,
-            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest",
+            "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest",
             str(out_seg),
         ]
 

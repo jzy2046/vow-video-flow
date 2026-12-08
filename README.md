@@ -16,6 +16,7 @@ vow-video-flow/
 │   ├── paths.json                  # 主游戏仓库、评审素材目录、本地渲染输出目录
 │   └── guardrails.json             # 商标哈希拦截、AI营销腔黑名单、敏感信息正则
 ├── docs/
+│   ├── persona-and-boundaries.md   # 团队真实人设、老团长视角与严格保密边界（写稿必读）
 │   ├── voice-and-style.md          # 口碑账号调性宪法（活人味标准 & 反AI味清单）
 │   ├── daily-workflow.md           # 每日 20 分钟日更 SOP（从挖坑到复盘）
 │   ├── season1-growth-map.md       # 第一季 11 集真实成长素材地图（2026-10-09 ~ 12-08）
