@@ -7,11 +7,11 @@
       "id": "EP01",
       "slug": "ue5-first-package-8-fails",
       "date_range": "2026-10-09 ~ 10-14",
-      "title": "头铁开坑 UE5，以为叫 AI 摆个村子就能玩，结果打包翻了 8 次车",
-      "audience": "AI圈 / 独立开发",
+      "title": "魔兽长草期搭公益服不过瘾，火车王带 AI 造原创 UE5 网游，光打包就灭 8 把",
+      "audience": "AI圈 / 独立开发 + 老网游玩家",
       "status": "scripted",
       "dir": "episodes/EP01-ue5-first-package-8-fails",
-      "one_line_hook": "我以为让 AI 搭个新手村就能开测，结果光打包就翻了 8 次车、显存干爆、服务端启动空指针秒崩。",
+      "one_line_hook": "以前魔兽长草期总被老团员起哄搭公益怀旧服解闷，干脆趁 AI 降门槛，我这火车王拉着三哥和另外两位老战友自己造一款原创 UE5 暗黑武侠网游——结果光打第一个包就灭了 8 把。",
       "evidence": [
         "E:/vow_reign-source/docs/ashpine-valley-postmortem.md",
         "E:/vow_reign-source/assets/concepts/source-prompts.md"

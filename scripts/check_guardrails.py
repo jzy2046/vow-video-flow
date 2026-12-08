@@ -34,6 +34,7 @@ def iter_repo_files(scan_exts: set[str], ignore_dirs: set[str]) -> list[Path]:
 def main() -> int:
     cfg = load_guardrails_config()
     blocked_hashes = set(cfg.get("blocked_2gram_sha256", []))
+    hash_labels = cfg.get("blocked_2gram_labels", {})
     local_blocked = cfg.get("blocked_plaintext_local", [])
     buzzwords = cfg.get("ai_buzzwords_blacklist", [])
     sensitive_patterns = [re.compile(p) for p in cfg.get("sensitive_regexes", [])]
@@ -54,12 +55,14 @@ def main() -> int:
             warnings.append(f"[WARN] Non-UTF8 file skipped: {rel}")
             continue
 
-        # 1. Blocked trademark 2-grams (hash match, never prints the forbidden string)
+        # 1. Blocked 2-grams (pending trademark / forbidden compliance terms; never prints plaintext)
         for line_no, line in enumerate(text.splitlines(), start=1):
             hits = find_blocked_2grams(line, blocked_hashes)
             if hits:
+                h_prefix = hits[0][1]
+                label = hash_labels.get(h_prefix, "BLOCKED_TERM")
                 errors.append(
-                    f"[ERROR][TRADEMARK] {rel}:{line_no} contains blocked trademark sequence (hash={hits[0][1]})"
+                    f"[ERROR][{label}] {rel}:{line_no} contains blocked sequence (hash={h_prefix})"
                 )
             for word in local_blocked:
                 if word and word in line:

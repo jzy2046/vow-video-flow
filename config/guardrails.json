@@ -1,8 +1,13 @@
 {
   "public_name": "代号：VOW",
   "blocked_2gram_sha256": [
-    "9b7766bec9e9fa543c68198dafc04d3c40faa3d4684146f85c808f7e468446dd"
+    "9b7766bec9e9fa543c68198dafc04d3c40faa3d4684146f85c808f7e468446dd",
+    "5338386d8ebcc8924b3a9c02f7481b76db4b5e4ac87bb960f6c86cdd88724612"
   ],
+  "blocked_2gram_labels": {
+    "9b7766bec9": "PENDING_TRADEMARK",
+    "5338386d8e": "FORBIDDEN_SERVER_WORDING"
+  },
   "ai_buzzwords_blacklist": [
     "赋能",
     "颠覆",
