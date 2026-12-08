@@ -45,12 +45,12 @@ SHOTS = [
     {"dur": 1.8, "kind": "video", "src": CLIPS / "S04_04.mp4", "ss": 0.6, "tag": "AI概念"},
     # 9.4 - 15.6s: STONE STELE GUARDIAN BOSS (CONCEPT -> REAL UE5 -> ACTION CLASH)
     {"dur": 2.0, "kind": "video", "src": CLIPS / "S06_01_v2.mp4", "ss": 0.3, "tag": "AI概念"},
-    {"dur": 2.1, "kind": "image", "src": Path("E:/vowreign_assets/Local/Reviews/b03_prod_pie/01_prod_idle.png"), "tag": "UE5实机"},
+    {"dur": 2.1, "kind": "image", "src": Path("E:/vowreign_assets/Local/Reviews/b03_prod_pie/01_prod_idle.png"), "tag": "UE5实机", "crop_x": 656},
     {"dur": 2.1, "kind": "video", "src": CLIPS / "S06_08_v3.mp4", "ss": 0.4, "tag": "AI概念"},
     # 15.6 - 24.4s: FAST COMBAT MONTAGE + REAL UE5 FROST BEAST + NATIVE 9:16 CHARACTER STAGE
     {"dur": 1.7, "kind": "video", "src": CLIPS / "S05_02.mp4", "ss": 0.4, "tag": "AI概念"},
     {"dur": 1.7, "kind": "video", "src": CLIPS / "S06_06.mp4", "ss": 0.5, "tag": "AI概念"},
-    {"dur": 1.6, "kind": "image", "src": Path("E:/vowreign_assets/Local/Reviews/b04_formal_map08_pie_20261123/01_formal_b04_intact_cavern.png"), "tag": "UE5实机"},
+    {"dur": 1.6, "kind": "image", "src": Path("E:/vowreign_assets/Local/Reviews/b04_formal_map08_pie_20261123/01_formal_b04_intact_cavern.png"), "tag": "UE5实机", "crop_x": 220},
     {"dur": 1.3, "kind": "video", "src": CHAR_STAGE / "jianke_M.mp4", "ss": 0.5, "tag": "角色实机预览"},
     {"dur": 1.2, "kind": "video", "src": CHAR_STAGE / "yuangong_F.mp4", "ss": 0.5, "tag": "角色实机预览"},
     {"dur": 1.3, "kind": "video", "src": CHAR_STAGE / "huanling_F.mp4", "ss": 0.5, "tag": "角色实机预览"},
@@ -181,9 +181,10 @@ def render_shot(shot: dict, idx: int, tmp: Path) -> Path:
             in_args = ["-stream_loop", "-1", "-i", str(src), "-loop", "1", "-t", f"{dur:.3f}", "-i", str(tag_png)]
         else:
             # Full-screen vertical Ken Burns push-in on HUD-free UE5 real Boss shot
+            crop_x = int(shot.get("crop_x", 656))
             vf = (
                 f"[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,"
-                f"crop=608:1080:(in_w-608)/2:0,"
+                f"crop=608:1080:{crop_x}:0,"
                 f"zoompan=z='min(1.12,1+0.12*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS},"
                 f"eq=contrast=1.08:brightness=0.02,vignette=PI/5,setsar=1[base];"
                 f"[base][1:v]overlay=0:0:shortest=1[vout]"
