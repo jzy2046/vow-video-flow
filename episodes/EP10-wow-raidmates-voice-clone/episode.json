@@ -1,0 +1,21 @@
+{
+  "id": "EP10",
+  "slug": "wow-raidmates-voice-clone",
+  "project_public_name": "代号：VOW",
+  "date_range": "2026-12-02",
+  "title": "没请商业配音，我把魔兽老团员的声音一个个克隆进《代号：VOW》当 NPC",
+  "audience": "破圈口碑特辑（老玩家情怀 + AI语音 + 内测强转化）",
+  "status": "scripted",
+  "pinned_candidate": true,
+  "can_air_early": true,
+  "created_at": "2026-12-08",
+  "commits": [],
+  "evidence": [
+    "E:/vow_reign-source/docs/voice-system-20261202.md",
+    "E:/vow_reign-source/assets/audio/voice/voice-cast.json",
+    "E:/vow_reign-source/scripts/voice/make-voice-lines.py",
+    "E:/vowreign_assets/SourceArt/VoiceLines20261202/index.html"
+  ],
+  "next_problem": "江湖里终于有了老哥们的声音，可真人进服一验战斗和界面细节，AI「嘴上说修好了、实机还坏着」的毛病又冒头了。",
+  "comment_prompt": "如果《代号：VOW》开内测，给首批进粉丝群的核心玩家留几个 NPC 专属配音位——你最想在游戏里当铁匠、酒馆掌柜还是守城校尉？评论区报角色！"
+}

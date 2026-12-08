@@ -168,11 +168,32 @@
         "E:/vow_reign-source/game/Vowreign/Source/Vowreign/Character/VowCharacterMovementComponent.ClientAuthority.cpp"
       ],
       "commits": [],
-      "next_problem": "服务器撑住了，真人进服验细节，AI「嘴上说修好了、实机还坏着」开始频繁坑人。",
+      "next_problem": "服务器撑住了，可全屏对话重构完一看——NPC 光张嘴不出声，总觉得这江湖缺了点活人味。",
       "comment_prompt": "玩多人网游你更烦哪种？为了死防外挂偶尔被服务器强行拉回，还是允许极小容差换一套丝滑走位？"
     },
     {
       "id": "EP10",
+      "slug": "wow-raidmates-voice-clone",
+      "date_range": "2026-12-02",
+      "title": "没请商业配音，我把魔兽老团员的声音一个个克隆进《代号：VOW》当 NPC",
+      "audience": "破圈口碑特辑（老玩家情怀 + AI语音 + 内测强转化）",
+      "status": "scripted",
+      "dir": "episodes/EP10-wow-raidmates-voice-clone",
+      "pinned_candidate": true,
+      "can_air_early": true,
+      "one_line_hook": "当年在艾泽拉斯一起开荒的老团员散落各地，我没请商业配音，找大伙本人授权录语音，用 ElevenLabs 把 9 位兄弟姐妹的声音全接进了《代号：VOW》的暗黑武侠江湖。",
+      "evidence": [
+        "E:/vow_reign-source/docs/voice-system-20261202.md",
+        "E:/vow_reign-source/assets/audio/voice/voice-cast.json",
+        "E:/vow_reign-source/scripts/voice/make-voice-lines.py",
+        "E:/vowreign_assets/SourceArt/VoiceLines20261202/index.html"
+      ],
+      "commits": [],
+      "next_problem": "江湖里终于有了老哥们的声音，可真人进服一验战斗和界面细节，AI「嘴上说修好了、实机还坏着」的毛病又冒头了。",
+      "comment_prompt": "如果《代号：VOW》开内测，给首批进粉丝群的毒舌老玩家留几个 NPC 专属配音位——你最想在游戏里当铁匠、酒馆老板还是守城校尉？评论区报角色！"
+    },
+    {
+      "id": "EP11",
       "slug": "ai-says-fixed-boss-stabs-air-and-missed-branch",
       "date_range": "2026-12-02 ~ 12-07",
       "title": "AI 嘴上说「修好了」，实机 Boss 还在背身戳空气 + 忘合分支连漏两包",
@@ -191,7 +212,7 @@
       "comment_prompt": "用 AI 写代码，最让你血压瞬间飙升的一句话是不是『我已经彻底修复了』？你们是怎么逼 AI 交真证据的？"
     },
     {
-      "id": "EP11",
+      "id": "EP12",
       "slug": "framework-works-now-polish-with-beta-testers",
       "date_range": "2026-12-07 ~ 12-08",
       "title": "框架终于全跑通，但 11 条「挑刺清单」说明——好玩只能靠真人磨",
