@@ -18,7 +18,7 @@
       ],
       "commits": ["937902bb7", "df176a0e1"],
       "next_problem": "村子能进去了，但怪横着跑、放技能还能把客户端干闪退。",
-      "comment_prompt": "你们第一次让 AI 碰 UE5 打包时，有没有被『编辑器里好好的、一打包就报错』坑到怀疑人生？"
+      "comment_prompt": "你们平时带 AI 干活，是不是也像火车王带野团，天天给乱 ADD 擦屁股？"
     },
     {
       "id": "EP02",
@@ -34,18 +34,38 @@
         "E:/vow_reign-source/docs/sword-trails-20261023.md"
       ],
       "commits": ["f908a4d81", "df3b23d04"],
-      "next_problem": "工程涨到 87GB，改两行代码打包动不动白编 2.5 小时。",
+      "next_problem": "怪和技能能打了，但最核心的职业玩法我和三哥吵了好几个晚上，最后不得不推倒重来。",
       "comment_prompt": "玩动作 MMO 你最忍不了哪种『廉价感』？怪横着滑步、背身砍空气，还是技能全屏光污染？"
     },
     {
       "id": "EP03",
+      "slug": "pivot-roguelike-to-9-professions",
+      "date_range": "2026-10-17 ~ 11-05",
+      "title": "和三哥吵了好几个晚上，我咬牙认错：推倒 11,032 行代码，从肉鸽自由 BD 改回 9 大固定职业",
+      "audience": "核心成长集（硬核 MMO 玩家 + AI开发）",
+      "status": "scripted",
+      "dir": "episodes/EP03-pivot-roguelike-to-9-professions",
+      "core_growth_episode": true,
+      "one_line_hook": "我非要搞肉鸽自由 BD 博前十几秒爽感，结果自己玩下来彻底错位——还是三哥对，咬牙认错推倒 79 个文件、11,032 行代码，全部改回 9 大固定职业。",
+      "evidence": [
+        "E:/vow_reign-source/docs/talent-playtest-implementation.md",
+        "E:/vow_reign-source/docs/design/astrolabe-clarity-20261023/prototype.html",
+        "E:/vow_reign-source/docs/design/skill-line-20261101/index.html",
+        "E:/vow_reign-source/docs/skill-line-open-and-female-hero-20261105.md"
+      ],
+      "commits": ["a2872a1ab", "3781b0433", "f11f5a964"],
+      "next_problem": "刚重构完 9 大固定职业点下打包准备发给三哥试玩，电脑一口气编译 2.5 小时在最后一步炸了。",
+      "comment_prompt": "你们玩 MMO，更喜欢无职业限制随便搭技能的自由爽感，还是传统固定职业各司其职、越玩越有味的持久感？"
+    },
+    {
+      "id": "EP04",
       "slug": "build-2h-fail-and-preflight-gate",
       "date_range": "2026-11-01 ~ 11-06",
-      "title": "白编 2.5 小时 + 差点只换服不换库，人类被迫给 AI 造「安检门」",
+      "title": "刚重构完九职业就白编 2.5 小时 + 差点只换服不换库，总监给 AI 造「安检门」",
       "audience": "AI编程 / 工程向",
       "status": "idea",
       "dir": "",
-      "one_line_hook": "AI 起重名变量让全量打包白跑 1 小时 42 分，上线还差点忘了同步更新数据库和 API。",
+      "one_line_hook": "AI 起重名变量让九职业全量打包白跑 1 小时 42 分，上线还差点忘了同步更新数据库和 API。",
       "evidence": [
         "E:/vow_reign-source/docs/build-hazard-preflight-20261105.md",
         "E:/vow_reign-source/scripts/check-ue-build-hazards.py",
@@ -57,7 +77,7 @@
       "comment_prompt": "用 AI 写中大型项目，是死磕提示词更有用，还是给 AI 套一堆『犯错就拦截的安检脚本』更有用？"
     },
     {
-      "id": "EP04",
+      "id": "EP05",
       "slug": "copy-aaa-color-grading-fail",
       "date_range": "2026-11-07 ~ 11-15",
       "title": "照抄大厂 22 层调色翻车！编辑器美如画，客户端里人黑成煤球",
@@ -77,7 +97,7 @@
       "comment_prompt": "玩俯视角端游，你更要电影感拉满，还是哪怕开最低画质也能一眼看清红圈预警和自己人在哪？"
     },
     {
-      "id": "EP05",
+      "id": "EP06",
       "slug": "396-commits-5-ai-build-lock-war",
       "date_range": "2026-11-12 ~ 11-16",
       "title": "一天狂交 396 次提交的代价——5 个 AI 抢编译锁，把同伙活活饿了 3 小时",
@@ -96,7 +116,7 @@
       "comment_prompt": "试过同时开 5 个 AI 改同一个工程吗？最后到底是效率起飞，还是互相抢内存、擦屁股？"
     },
     {
-      "id": "EP06",
+      "id": "EP07",
       "slug": "invisible-npc-and-rejected-ai-ui",
       "date_range": "2026-11-18 ~ 11-21",
       "title": "「隐身 NPC 灵异事件」+ AI 自画草稿 UI 被当场毙掉",
@@ -117,7 +137,7 @@
       "comment_prompt": "看一款独立游戏，你最容易一眼看出『廉价感/AI味』的是建模贴图，还是字顶边框、排版乱的 UI？"
     },
     {
-      "id": "EP07",
+      "id": "EP08",
       "slug": "3d-uncanny-valley-boss-split-and-neck-fusion",
       "date_range": "2026-11-16 ~ 11-26",
       "title": "AI 3D 建模的恐怖谷——石碑跟着脊柱折成麻花，主角换头脖子裂开",
@@ -137,7 +157,7 @@
       "comment_prompt": "如果独立 MMO 用 AI 生成 3D 粗模、人类再拆件修权重修接缝，你能接受吗？看 Boss 战你最出戏的是哪一点？"
     },
     {
-      "id": "EP08",
+      "id": "EP09",
       "slug": "dps-meter-561ms-disk-write-lag",
       "date_range": "2026-11-29",
       "title": "「跑步 60 帧、一打怪变 PPT」——真凶竟是每 0.5 秒写盘的伤害统计",
@@ -154,7 +174,7 @@
       "comment_prompt": "你见过最哭笑不得的性能 Bug 是啥？来比比『每 0.5 秒在主线程重写一遍全量历史 JSON』有多离谱。"
     },
     {
-      "id": "EP09",
+      "id": "EP10",
       "slug": "one-player-10fps-server-and-anticheat",
       "date_range": "2026-12-02 ~ 12-06",
       "title": "1 个人上线就把服务器干到 10 帧！恶补 200 人同服的网络课",
@@ -172,13 +192,13 @@
       "comment_prompt": "玩多人网游你更烦哪种？为了死防外挂偶尔被服务器强行拉回，还是允许极小容差换一套丝滑走位？"
     },
     {
-      "id": "EP10",
+      "id": "EP11",
       "slug": "wow-raidmates-voice-clone",
       "date_range": "2026-12-02",
       "title": "没请商业配音，我把魔兽老团员的声音一个个克隆进《代号：VOW》当 NPC",
       "audience": "破圈口碑特辑（老玩家情怀 + AI语音 + 内测强转化）",
       "status": "scripted",
-      "dir": "episodes/EP10-wow-raidmates-voice-clone",
+      "dir": "episodes/EP11-wow-raidmates-voice-clone",
       "pinned_candidate": true,
       "can_air_early": true,
       "one_line_hook": "当年在艾泽拉斯一起开荒的老团员散落各地，我没请商业配音，找大伙本人授权录语音，用 ElevenLabs 把 9 位兄弟姐妹的声音全接进了《代号：VOW》的暗黑武侠江湖。",
@@ -190,10 +210,10 @@
       ],
       "commits": [],
       "next_problem": "江湖里终于有了老哥们的声音，可真人进服一验战斗和界面细节，AI「嘴上说修好了、实机还坏着」的毛病又冒头了。",
-      "comment_prompt": "如果《代号：VOW》开内测，给首批进粉丝群的毒舌老玩家留几个 NPC 专属配音位——你最想在游戏里当铁匠、酒馆老板还是守城校尉？评论区报角色！"
+      "comment_prompt": "如果《代号：VOW》开内测，给首批进粉丝群的核心玩家留几个 NPC 专属配音位——你最想在游戏里当铁匠、酒馆掌柜还是守城校尉？评论区报角色！"
     },
     {
-      "id": "EP11",
+      "id": "EP12",
       "slug": "ai-says-fixed-boss-stabs-air-and-missed-branch",
       "date_range": "2026-12-02 ~ 12-07",
       "title": "AI 嘴上说「修好了」，实机 Boss 还在背身戳空气 + 忘合分支连漏两包",
@@ -212,7 +232,7 @@
       "comment_prompt": "用 AI 写代码，最让你血压瞬间飙升的一句话是不是『我已经彻底修复了』？你们是怎么逼 AI 交真证据的？"
     },
     {
-      "id": "EP12",
+      "id": "EP13",
       "slug": "framework-works-now-polish-with-beta-testers",
       "date_range": "2026-12-07 ~ 12-08",
       "title": "框架终于全跑通，但 11 条「挑刺清单」说明——好玩只能靠真人磨",

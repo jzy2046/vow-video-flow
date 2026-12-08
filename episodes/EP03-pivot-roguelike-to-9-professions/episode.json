@@ -1,0 +1,24 @@
+{
+  "id": "EP03",
+  "slug": "pivot-roguelike-to-9-professions",
+  "project_public_name": "代号：VOW",
+  "date_range": "2026-10-17 ~ 11-05",
+  "title": "和三哥吵了好几个晚上，我咬牙认错：推倒 11,032 行代码，从肉鸽自由 BD 改回 9 大固定职业",
+  "audience": "核心成长集（硬核 MMO 玩家 + AI 产品/独立开发）",
+  "status": "scripted",
+  "core_growth_episode": true,
+  "created_at": "2026-12-08",
+  "commits": [
+    "a2872a1ab",
+    "3781b0433",
+    "f11f5a964"
+  ],
+  "evidence": [
+    "E:/vow_reign-source/docs/talent-playtest-implementation.md",
+    "E:/vow_reign-source/docs/design/astrolabe-clarity-20261023/prototype.html",
+    "E:/vow_reign-source/docs/design/skill-line-20261101/index.html",
+    "E:/vow_reign-source/docs/skill-line-open-and-female-hero-20261105.md"
+  ],
+  "next_problem": "咬牙熬完 79 个文件、11,032 行大重构，兴冲冲点下九职业打包准备发给三哥试玩——结果电脑一口气编译两个半小时，在最后一步直接炸了。",
+  "comment_prompt": "你们玩 MMO，更喜欢无职业限制随便搭技能的自由爽感，还是传统固定职业各司其职、越玩越有味的持久感？"
+}
